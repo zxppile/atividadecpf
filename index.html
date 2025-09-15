@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Pessoas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Consulta de Cadastros</h1>
+        <div class="search-box">
+            <label for="cpfInput">Buscar por CPF:</label>
+            <input type="text" id="cpfInput" placeholder="Digite o CPF" oninput="searchByCPF()">
+        </div>
+        <div id="result" class="result">
+            <!-- Resultados da busca serão exibidos aqui -->
+        </div>
+    </div>
+
+    <script>
+        // Carregar o arquivo JSON e exibir os cadastros
+        fetch('index.json')
+            .then(response => response.json())
+            .then(data => {
+                window.cadastros = data.cadastros;
+            })
+            .catch(error => console.error('Erro ao carregar o JSON:', error));
+
+        // Função para buscar pelo CPF
+        function searchByCPF() {
+            const cpfInput = document.getElementById('cpfInput').value;
+            const resultDiv = document.getElementById('result');
+
+            // Limpar o resultado anterior
+            resultDiv.innerHTML = '';
+
+            if (cpfInput) {
+                // Filtrar o cadastro pelo CPF
+                const cadastro = window.cadastros.find(c => c.cpf === cpfInput);
+
+                if (cadastro) {
+                    // Exibir o cadastro encontrado
+                    resultDiv.innerHTML = `
+                        <p><strong>Nome:</strong> ${cadastro.nome} ${cadastro.sobrenome}</p>
+                        <p><strong>Cidade:</strong> ${cadastro.cidade}</p>
+                        <p><strong>País:</strong> ${cadastro.pais}</p>
+                    `;
+                } else {
+                    // Caso não encontre o CPF
+                    resultDiv.innerHTML = `<p>Cadastro não encontrado para o CPF: ${cpfInput}</p>`;
+                }
+            } else {
+                // Caso o campo de CPF esteja vazio
+                resultDiv.innerHTML = '';
+            }
+        }
+    </script>
+</body>
+</html>

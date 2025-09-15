@@ -1,0 +1,75 @@
+{
+    "cadastros": [
+      {
+        "cpf": "1234567891018",
+        "nome": "João",
+        "sobrenome": "Silva",
+        "cidade": "São Paulo",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891017",
+        "nome": "Maria",
+        "sobrenome": "Oliveira",
+        "cidade": "Rio de Janeiro",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891016",
+        "nome": "Carlos",
+        "sobrenome": "Santos",
+        "cidade": "Belo Horizonte",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891015",
+        "nome": "Ana",
+        "sobrenome": "Costa",
+        "cidade": "Salvador",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891014",
+        "nome": "Lucas",
+        "sobrenome": "Pereira",
+        "cidade": "Porto Alegre",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891013",
+        "nome": "Fernanda",
+        "sobrenome": "Melo",
+        "cidade": "Fortaleza",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "42644306825",
+        "nome": "Gabriel",
+        "sobrenome": "Sanches",
+        "cidade": "Mogi Das Cruzes",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "65498732100",
+        "nome": "Patrícia",
+        "sobrenome": "Gomes",
+        "cidade": "Manaus",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891011",
+        "nome": "Eduardo",
+        "sobrenome": "Rocha",
+        "cidade": "Recife",
+        "pais": "Brasil"
+      },
+      {
+        "cpf": "1234567891012",
+        "nome": "Juliana",
+        "sobrenome": "Cardoso",
+        "cidade": "Brasília",
+        "pais": "Brasil"
+      }
+    ]
+  }
+  
